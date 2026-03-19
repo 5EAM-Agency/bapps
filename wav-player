@@ -1,0 +1,19 @@
+# Install Flatpack
+flatpak remote-add --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo
+
+# Install Flatpack plugin
+
+apt install gnome-software-plugin-flatpak
+
+# Reboot
+
+# Install Amberol
+
+https://gitlab.gnome.org/World/amberol/-/blob/main/README.md
+
+# Install OBS
+https://obsproject.com/kb/linux-installation
+
+# Install Restreamer project
+https://github.com/datarhei/restreamer/tree/2.x
+
